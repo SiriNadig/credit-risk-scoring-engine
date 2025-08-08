@@ -1,0 +1,108 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Data files (large datasets)
+data/accepted_2007_to_2018Q4.csv
+data/loan_sample.csv
+data/lending_club_cleaned.csv
+data/X.pkl
+data/y.pkl
+data/X_test.pkl
+data/y_test.pkl
+data/preprocessor.pkl
+data/preprocessor_simple.pkl
+data/feature_names.json
+data/feature_names_simple.json
+
+# Model files (can be regenerated)
+*.pkl
+*.joblib
+*.h5
+*.hdf5
+*.pth
+*.pt
+
+# Logs
+*.log
+logs/
+batch_scoring.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Power BI files
+*.pbix
+*.pbix.bak
+
+# Large files
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.hdf
+*.h5
+
+# Keep only small sample files
+!sample_batch_scoring.csv
+!data/sample_*.csv

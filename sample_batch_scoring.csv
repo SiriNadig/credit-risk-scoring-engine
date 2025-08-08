@@ -1,0 +1,21 @@
+loan_amnt,annual_inc,emp_length,purpose,home_ownership,fico_range_high
+5000,45000,2 years,debt_consolidation,RENT,720
+15000,75000,5 years,credit_card,MORTGAGE,780
+8000,60000,1 year,home_improvement,OWN,650
+25000,120000,8 years,major_purchase,MORTGAGE,820
+3000,35000,< 1 year,car,RENT,580
+12000,85000,3 years,small_business,OWN,750
+7000,55000,4 years,medical,MORTGAGE,680
+18000,95000,6 years,moving,OWN,790
+4000,40000,2 years,vacation,RENT,620
+22000,110000,10+ years,house,MORTGAGE,850
+6000,50000,1 year,debt_consolidation,RENT,600
+10000,70000,7 years,credit_card,OWN,760
+9000,65000,3 years,home_improvement,MORTGAGE,710
+35000,150000,12 years,major_purchase,OWN,880
+2000,30000,< 1 year,car,RENT,550
+16000,90000,4 years,small_business,MORTGAGE,770
+5000,45000,2 years,medical,RENT,630
+14000,80000,5 years,moving,OWN,740
+8000,60000,1 year,vacation,RENT,590
+30000,130000,9 years,house,MORTGAGE,830
